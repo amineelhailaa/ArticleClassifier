@@ -1,19 +1,22 @@
 # Data loading, preprocessing, and evaluation
 numpy
 pandas
+pyarrow
 scikit-learn
 python-dotenv
 
-# RNN/LSTM models (includes tf.keras) and training visualization
-tensorflow>=2.16  # Keras 3: .keras saving / TextVectorization behaviour
+# Deep learning and Word2Vec
+tensorflow>=2.16
 tensorboard
+gensim
 
 # Exploratory analysis and plots
 matplotlib
 seaborn
 wordcloud
 
-# Notebook development
+# Notebook development and deployment
 jupyterlab
 ipykernel
 ipython
+streamlit
